@@ -1,3 +1,4 @@
+# Quelle: https://www.google.com/search?q=k3s+ingress+example&oq=k3s+ingress+route&gs_lcrp=EgZjaHJvbWUqCggEEAAYgAQYogQyBggAEEUYOTIICAEQABgWGB4yCggCEAAYgAQYogQyCggDEAAYgAQYogQyCggEEAAYgAQYogQyBwgFEAAY7wUyCggGEAAYgAQYogTSAQkxNTY0NmowajSoAgCwAgE&sourceid=chrome&ie=UTF-8
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
